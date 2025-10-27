@@ -14,7 +14,7 @@ use Exception;
 
 class ImportNbaGamesCommand extends Command
 {
-    protected $signature = 'nba:import {--page=1} {--pages=1}';
+    protected $signature = 'nba:import {--page=1} {--pages=100}';
     protected $description = 'Importa juegos desde la API de NBA y los guarda en base de datos con logs.';
 
     public function handle()
